@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# Just in case a log ever ends up in the repo folder
+worklogs/
+*.txt
+!requirements.txt
+
+# OS noise
+.DS_Store
+Thumbs.db
